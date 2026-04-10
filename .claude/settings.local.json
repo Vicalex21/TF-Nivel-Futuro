@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /c/Users/trotu/TowerDefenseV1 -type f -name *.cs)",
+      "Bash(find /c/Users/trotu/TowerDefenseV1/Assets -type f ! -name \"*.meta\" -exec basename {})",
+      "Bash(gh auth:*)",
+      "Bash(git:*)"
+    ]
+  }
+}
