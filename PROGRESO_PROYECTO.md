@@ -39,14 +39,36 @@ Assets/
 │   │   └── Piso_Espacio.png
 │   └── Sprite Sheets/
 │       ├── Defensa/
-│       │   └── torre tesla.png
+│       │   ├── torre tesla.png
+│       │   └── Torre tesla/
+│       │       ├── Torre tesla Constru.png
+│       │       ├── Torre tesla activadaa 2.png
+│       │       ├── Torre tesla por atacar.png
+│       │       ├── rayo Torre tesla.png
+│       │       └── torre tesla apagado.png
 │       ├── Enemigos/Slimes/
 │       │   ├── Slime Cielo derecha SS.png
 │       │   ├── Slime Futuro (derecha/frente/izquierda) SS.png
 │       │   ├── Slime del espacio (derecha/frente/izquierda) SS.png
 │       │   └── Slime tierra (derecha/frente/izquierda) SS.png
 │       ├── Mapas (Niveles)/
-│       │   └── Piso tierra/Pisos_Tierra.png
+│       │   ├── Piso tierra/Pisos_Tierra.png
+│       │   ├── Nivel del Futuro/
+│       │   │   ├── Baldoza 80.png
+│       │   │   ├── Baldoza Externa futuro 1-1 a 1-4.png
+│       │   │   ├── Baldoza Futuro 1-80.png
+│       │   │   ├── Baldoza Futuro 2-1 a 2-4.png
+│       │   │   ├── Baldoza Futuro 2.png
+│       │   │   ├── Baldoza Futuro abajo.png
+│       │   │   └── Baldoza futuro arriba.png
+│       │   └── Nivel del Infierno/
+│       │       ├── baldoza lava 1-80.png
+│       │       ├── baldoza lava 2-80.png
+│       │       ├── camino lava 1-80.png
+│       │       ├── Camino lava izq.png
+│       │       ├── Esquina 1.png
+│       │       ├── Esquina Gorda.png
+│       │       └── New Piskel (1).png
 │       └── Torre Menu/
 │           ├── Piso_Infierno_Sprite_Sheet.png
 │           ├── Slime_Futuro_Sprite_Sheets.png
@@ -249,6 +271,26 @@ Referencia completa: `C:\Users\trotu\sdsadasdasdas\CONFIGURACION_PIXEL_PERFECT.m
 
 ---
 
+## Repositorio GitHub
+
+- **Repo:** Bastiiup/Tower-Defense (privado)
+- **Ramas:** main (produccion), ramaBasti (rama personal de trabajo)
+- **Git user:** Bastiiup / bastianfuentealba56@gmail.com
+
+---
+
+## Avances 2026-04-15
+
+- Clonado repo Tower-Defense desde GitHub a local
+- Agregados sprites de Torre Tesla separados (5 estados: construyendo, activada, por atacar, rayo, apagada)
+- Agregadas baldosas para nivel Futuro (12 sprites variados)
+- Agregadas baldosas para nivel Infierno (7 sprites: lava, caminos, esquinas)
+- Actualizada paleta Baldosas Suelo Tierra
+- Actualizada escena Nivel Tierra
+- Creada rama ramaBasti para trabajo personal
+
+---
+
 ## Notas Tecnicas
 
 - Los sprites SIEMPRE deben tener PPU = 80
@@ -257,3 +299,4 @@ Referencia completa: `C:\Users\trotu\sdsadasdasdas\CONFIGURACION_PIXEL_PERFECT.m
 - El Tile Anchor SIEMPRE debe ser (0, 0, 0)
 - Al crear una nueva escena, configurar Grid y Camera ANTES de pintar tiles
 - Unity no borra escenas al crear nuevas, solo abre la nueva
+- En Tile Palette: [ y ] para rotar tiles, Shift+[ y Shift+] para flip
