@@ -20,7 +20,10 @@
       "Bash(ls \"Assets/Anim/\"*[Gg]olem*)",
       "Bash(find Assets/ -name '*.meta' -exec grep -l 'guid: __TRACKED_VAR__' '{}' ';')",
       "Bash(find Assets/ -name \"*.meta\" -exec grep -l \"3974e66e831a5a0429aec69c28776c09\" {} +)",
-      "Bash(echo \"Exit: $?\")"
+      "Bash(echo \"Exit: $?\")",
+      "Read(//c/Juegos prueba/Assets/**)",
+      "Bash(echo \"Markers: $?\")",
+      "Bash(grep -rn \"4e29b1a8efbd4b44bb3f3716e73f07ff\" \"C:/Juegos prueba/Assets/Script/\"*.meta)"
     ]
   }
 }
