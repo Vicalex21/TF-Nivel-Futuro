@@ -16,8 +16,7 @@ public class WaveManager : MonoBehaviour
 {
     public wavedata[] waves;
     public Button StartWaveButton;
-
-    // CAMBIO: Ahora son arreglos (GameObject[]) para que puedas poner varios
+// listas para juntar mas enemigos, en caso de añadir mas dificultad, se añade otra linea especificando el tipo de dificultad 
     public GameObject[] easyEnemiesPrefabs;
     public GameObject[] hardEnemiesPrefabs;
     public GameObject[] mediumEnemiesPrefabs;
@@ -46,22 +45,21 @@ public class WaveManager : MonoBehaviour
 
         wavedata wave = waves[CurrentWaveIndex];
 
-        // --- 1. ENEMIGOS FÁCILES ---
+        //for para hacer que los enemigos aparezcan, en caso de otra dificultad, añadir otra
+
         for (int i = 0; i < wave.easyEnemies; i++)
         {
             SpawnRandomEnemy(easyEnemiesPrefabs);
             yield return new WaitForSeconds(wave.duration / 3 / wave.easyEnemies);
         }
 
-        // --- 2. ENEMIGOS MEDIANOS (Añadido ahora) ---
         for (int i = 0; i < wave.mediumEnemies; i++)
         {
             SpawnRandomEnemy(mediumEnemiesPrefabs);
-            // Dividimos el tiempo de la misma forma que los otros
             yield return new WaitForSeconds(wave.duration / 3 / wave.mediumEnemies);
         }
 
-        // --- 3. ENEMIGOS DIFÍCILES ---
+       
         for (int i = 0; i < wave.hardEnemies; i++)
         {
             SpawnRandomEnemy(hardEnemiesPrefabs);
@@ -74,12 +72,10 @@ public class WaveManager : MonoBehaviour
         CurrentWaveIndex++;
     }
 
-    // NUEVA FUNCIÓN: Elige un prefab al azar del arreglo que le pases
     void SpawnRandomEnemy(GameObject[] prefabs)
     {
-        if (prefabs.Length == 0) return; // Seguridad por si olvidas poner un prefab
+        if (prefabs.Length == 0) return;
 
-        // Elige un índice al azar entre 0 y el total de prefabs en la lista
         int randomIndex = Random.Range(0, prefabs.Length);
         GameObject prefabAInstanciar = prefabs[randomIndex];
 
