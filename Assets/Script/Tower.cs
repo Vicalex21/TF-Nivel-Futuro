@@ -127,7 +127,7 @@ public class Tower : MonoBehaviour
 
     void SetAnimTrigger(string triggerName)
     {
-        if (animator == null) return;
+        if (animator == null || animator.runtimeAnimatorController == null) return;
         animator.ResetTrigger("Activate");
         animator.ResetTrigger("Deactivate");
         animator.ResetTrigger("Charge");

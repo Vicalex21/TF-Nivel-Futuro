@@ -9,10 +9,8 @@ public class Projectile : MonoBehaviour
     {
         if (target == null)
         {
-            {
-                Destroy(gameObject);
-                return;
-            }
+            Destroy(gameObject);
+            return;
         }
 
         Vector3 dir = (target.position - transform.position).normalized;
@@ -24,14 +22,10 @@ public class Projectile : MonoBehaviour
         if (Vector2.Distance(transform.position, target.position) < 0.15f)
         {
             Enemy e = target.GetComponent<Enemy>();
-            e.health -= 1;
-            if (e.health <= 0)
+            if (e != null)
             {
-                {
-                    Destroy(target.gameObject);
-                }
+                e.TakeDamage(1);
             }
-
             Destroy(gameObject);
         }
     }

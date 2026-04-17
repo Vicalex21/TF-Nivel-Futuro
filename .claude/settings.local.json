@@ -5,7 +5,21 @@
       "Bash(find /c/Users/trotu/TowerDefenseV1/Assets -type f ! -name \"*.meta\" -exec basename {})",
       "Bash(gh auth:*)",
       "Bash(git:*)",
-      "Bash(grep -E \"\\\\.\\(controller|anim\\)$\")"
+      "Bash(grep -E \"\\\\.\\(controller|anim\\)$\")",
+      "Bash(cat)",
+      "Bash(bash /tmp/extract_sprites.sh)",
+      "Bash(grep -n \"spriteMode: 2\" \"/c/Users/trotu/TowerDefenseV1/Assets/Sprite/Sprite Sheets/Enemigos/golems/\"*/*.meta)",
+      "Bash(find \"Assets/Sprite/Sprite Sheets/Enemigos\" -name \"*.png.meta\" -exec grep -l \"filterMode: 1\" {} +)",
+      "Bash(find \"Assets/Sprite/Sprite Sheets/Enemigos\" -name \"*.png.meta\" -exec sed -i 's/filterMode: 1/filterMode: 0/g' {} +)",
+      "Bash(python3)",
+      "Bash(python *)",
+      "Bash(grep -iE \"\\\\.controller$\")",
+      "Bash(ls \"Assets/Anim/\"*Golem*Lava* \"Assets/Anim/\"*golem*lava*)",
+      "Bash(ls \"Assets/Anim/\"*Spawn*)",
+      "Bash(ls \"Assets/Anim/\"*Sobre* \"Assets/Anim/\"*sobre*)",
+      "Bash(ls \"Assets/Anim/\"*[Gg]olem*)",
+      "Bash(find Assets/ -name '*.meta' -exec grep -l 'guid: __TRACKED_VAR__' '{}' ';')",
+      "Bash(find Assets/ -name \"*.meta\" -exec grep -l \"3974e66e831a5a0429aec69c28776c09\" {} +)"
     ]
   }
 }
