@@ -1,8 +1,6 @@
 using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
-using UnityEngine.SceneManagement;
-using TMPro;
 
 public class Wavemanager : MonoBehaviour
 {
@@ -15,23 +13,9 @@ public class Wavemanager : MonoBehaviour
     public bool WaveRunning = false;
     public float enemySpeed = 2f;
 
-    private bool waveCompleted = false;
-
     void Start()
     {
-        StartWaveButton.onClick.AddListener(OnButtonClick);
-    }
-
-    void OnButtonClick()
-    {
-        if (waveCompleted)
-        {
-            NextScene();
-        }
-        else
-        {
-            IniciarOleada();
-        }
+        StartWaveButton.onClick.AddListener(IniciarOleada);
     }
 
     public void IniciarOleada()
@@ -54,29 +38,9 @@ public class Wavemanager : MonoBehaviour
             }
         }
 
-        yield return new WaitForSeconds(3f);
-
         WaveRunning = false;
-        waveCompleted = true;
         StartWaveButton.interactable = true;
-
-        TextMeshProUGUI btnText = StartWaveButton.GetComponentInChildren<TextMeshProUGUI>();
-        if (btnText != null)
-            btnText.text = "Siguiente";
-
-        Text btnTextLegacy = StartWaveButton.GetComponentInChildren<Text>();
-        if (btnTextLegacy != null)
-            btnTextLegacy.text = "Siguiente";
-    }
-
-    void NextScene()
-    {
-        int current = SceneManager.GetActiveScene().buildIndex;
-        int next = current + 1;
-        if (next < SceneManager.sceneCountInBuildSettings)
-        {
-            SceneManager.LoadScene(next);
-        }
+        CurrentWaveIndex++;
     }
 
     void SpawnEnemy(GameObject prefab)
