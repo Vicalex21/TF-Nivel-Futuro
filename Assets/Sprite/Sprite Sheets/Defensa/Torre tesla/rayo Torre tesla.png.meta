@@ -101,9 +101,15 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
+<<<<<<< Updated upstream
         y: 52
         width: 67
         height: 15
+=======
+        y: 40
+        width: 160
+        height: 40
+>>>>>>> Stashed changes
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -111,8 +117,13 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
+<<<<<<< Updated upstream
       spriteID: 14aec32dd8c78ef4fa6e82e7eca8de84
       internalID: 494240621
+=======
+      spriteID: 5dda0bab159c0ec4b9d1f4c026b815cf
+      internalID: -1141098435
+>>>>>>> Stashed changes
       vertices: []
       indices: 
       edges: []
@@ -121,10 +132,17 @@ TextureImporter:
       name: rayo Torre tesla_1
       rect:
         serializedVersion: 2
+<<<<<<< Updated upstream
         x: 176
         y: 50
         width: 72
         height: 19
+=======
+        x: 160
+        y: 40
+        width: 160
+        height: 40
+>>>>>>> Stashed changes
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -132,8 +150,13 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
+<<<<<<< Updated upstream
       spriteID: 740ffa2867204d1409e114353a6a3d5d
       internalID: 520346342
+=======
+      spriteID: 8cc061bf74b0ace41818c24095baf655
+      internalID: 2029142115
+>>>>>>> Stashed changes
       vertices: []
       indices: 
       edges: []
@@ -142,10 +165,17 @@ TextureImporter:
       name: rayo Torre tesla_2
       rect:
         serializedVersion: 2
+<<<<<<< Updated upstream
         x: 221
         y: 64
         width: 9
         height: 6
+=======
+        x: 0
+        y: 0
+        width: 160
+        height: 40
+>>>>>>> Stashed changes
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -153,6 +183,7 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
+<<<<<<< Updated upstream
       spriteID: ac701ae9d6a10d348a5ba4231ba2f890
       internalID: 1830545918
       vertices: []
@@ -176,6 +207,10 @@ TextureImporter:
       bones: []
       spriteID: 2dc5ab780ef590a4990739611f8017ab
       internalID: -1509331474
+=======
+      spriteID: 506b0ba6ad38dcd4d9a2687b1cb1767d
+      internalID: -273529701
+>>>>>>> Stashed changes
       vertices: []
       indices: 
       edges: []
@@ -191,10 +226,16 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
+<<<<<<< Updated upstream
       rayo Torre tesla_0: 494240621
       rayo Torre tesla_1: 520346342
       rayo Torre tesla_2: 1830545918
       rayo Torre tesla_3: -1509331474
+=======
+      rayo Torre tesla_0: -1141098435
+      rayo Torre tesla_1: 2029142115
+      rayo Torre tesla_2: -273529701
+>>>>>>> Stashed changes
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

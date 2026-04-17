@@ -12,7 +12,7 @@ public class wavedata
     public int hardEnemies = 2;
 
 }
-public class Wavemanager : MonoBehaviour
+public class WaveManager : MonoBehaviour
 {
     public wavedata[] waves;
     public Button StartWaveButton;
