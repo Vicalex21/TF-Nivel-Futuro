@@ -19,7 +19,8 @@
       "Bash(ls \"Assets/Anim/\"*Sobre* \"Assets/Anim/\"*sobre*)",
       "Bash(ls \"Assets/Anim/\"*[Gg]olem*)",
       "Bash(find Assets/ -name '*.meta' -exec grep -l 'guid: __TRACKED_VAR__' '{}' ';')",
-      "Bash(find Assets/ -name \"*.meta\" -exec grep -l \"3974e66e831a5a0429aec69c28776c09\" {} +)"
+      "Bash(find Assets/ -name \"*.meta\" -exec grep -l \"3974e66e831a5a0429aec69c28776c09\" {} +)",
+      "Bash(echo \"Exit: $?\")"
     ]
   }
 }

@@ -10,12 +10,8 @@ GameObject:
   m_Component:
   - component: {fileID: 4506212947824616060}
   - component: {fileID: 943899632444957192}
-<<<<<<< Updated upstream
   - component: {fileID: 8379213247544440525}
   - component: {fileID: 5765213247544440526}
-=======
-  - component: {fileID: 5514775699728221543}
->>>>>>> Stashed changes
   m_Layer: 0
   m_Name: Torre_Tesla
   m_TagString: Untagged
@@ -90,11 +86,7 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
-<<<<<<< Updated upstream
 --- !u!114 &8379213247544440525
-=======
---- !u!114 &5514775699728221543
->>>>>>> Stashed changes
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -103,7 +95,6 @@ MonoBehaviour:
   m_GameObject: {fileID: 8898115596904310634}
   m_Enabled: 1
   m_EditorHideFlags: 0
-<<<<<<< Updated upstream
   m_Script: {fileID: 11500000, guid: 475ad037e424fe2449c6ee5e0fc0cbfc, type: 3}
   m_Name:
   m_EditorClassIdentifier:
@@ -132,12 +123,3 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
-=======
-  m_Script: {fileID: 11500000, guid: 1af29480181cc7549a0ccaa91e191398, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  range: 3
-  fireRate: 1
-  projectilePrefab: {fileID: 5241531406389319297, guid: f99a5693aa14e864eaaaa1a7da0c2129, type: 3}
-  firePoint: {fileID: 4506212947824616060}
->>>>>>> Stashed changes

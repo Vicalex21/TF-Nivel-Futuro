@@ -1,15 +1,11 @@
 fileFormatVersion: 2
-<<<<<<< Updated upstream
 guid: 475ad037e424fe2449c6ee5e0fc0cbfc
-=======
-guid: 1af29480181cc7549a0ccaa91e191398
->>>>>>> Stashed changes
 MonoImporter:
   externalObjects: {}
   serializedVersion: 2
   defaultReferences: []
   executionOrder: 0
   icon: {instanceID: 0}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
+  userData:
+  assetBundleName:
+  assetBundleVariant:
