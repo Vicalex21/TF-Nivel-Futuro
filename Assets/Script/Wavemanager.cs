@@ -1,6 +1,8 @@
 using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.SceneManagement;
+using TMPro;
 
 public class Wavemanager : MonoBehaviour
 {
@@ -11,16 +13,30 @@ public class Wavemanager : MonoBehaviour
 
     public int CurrentWaveIndex = 0;
     public bool WaveRunning = false;
+    public float enemySpeed = 2f;
+
+    private bool waveCompleted = false;
 
     void Start()
     {
-        StartWaveButton.onClick.AddListener(IniciarOleada);
+        StartWaveButton.onClick.AddListener(OnButtonClick);
+    }
+
+    void OnButtonClick()
+    {
+        if (waveCompleted)
+        {
+            NextScene();
+        }
+        else
+        {
+            IniciarOleada();
+        }
     }
 
     public void IniciarOleada()
     {
         if (WaveRunning) return;
-
         StartCoroutine(RunWave());
     }
 
@@ -38,12 +54,30 @@ public class Wavemanager : MonoBehaviour
             }
         }
 
+        yield return new WaitForSeconds(3f);
+
         WaveRunning = false;
+        waveCompleted = true;
         StartWaveButton.interactable = true;
-        CurrentWaveIndex++;
+
+        TextMeshProUGUI btnText = StartWaveButton.GetComponentInChildren<TextMeshProUGUI>();
+        if (btnText != null)
+            btnText.text = "Siguiente";
+
+        Text btnTextLegacy = StartWaveButton.GetComponentInChildren<Text>();
+        if (btnTextLegacy != null)
+            btnTextLegacy.text = "Siguiente";
     }
 
-    public float enemySpeed = 2f;
+    void NextScene()
+    {
+        int current = SceneManager.GetActiveScene().buildIndex;
+        int next = current + 1;
+        if (next < SceneManager.sceneCountInBuildSettings)
+        {
+            SceneManager.LoadScene(next);
+        }
+    }
 
     void SpawnEnemy(GameObject prefab)
     {

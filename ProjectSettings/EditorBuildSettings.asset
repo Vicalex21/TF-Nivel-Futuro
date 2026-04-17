@@ -6,6 +6,15 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/Nivel Infierno.unity
+    guid: c49bfcb5e2c9f3e42aaec6c68df35972
+  - enabled: 1
+    path: Assets/Scenes/Nivel Espacio.unity
+    guid: 253912ab45fc3204383f4016570d9dc4
+  - enabled: 1
+    path: Assets/Scenes/Nivel Futuro.unity
+    guid: 91a264e53865ef94f85cfcb19d0347bb
+  - enabled: 1
     path: Assets/Scenes/SampleScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   m_configObjects: {}
