@@ -23,7 +23,9 @@
       "Bash(echo \"Exit: $?\")",
       "Read(//c/Juegos prueba/Assets/**)",
       "Bash(echo \"Markers: $?\")",
-      "Bash(grep -rn \"4e29b1a8efbd4b44bb3f3716e73f07ff\" \"C:/Juegos prueba/Assets/Script/\"*.meta)"
+      "Bash(grep -rn \"4e29b1a8efbd4b44bb3f3716e73f07ff\" \"C:/Juegos prueba/Assets/Script/\"*.meta)",
+      "Bash(echo \"Clean: $?\")",
+      "Bash(grep \"guid:\" \"C:/Juegos prueba/Assets/Script/\"*.meta)"
     ]
   }
 }
