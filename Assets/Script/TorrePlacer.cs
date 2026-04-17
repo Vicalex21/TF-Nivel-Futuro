@@ -108,7 +108,7 @@ public class TorrePlacer : MonoBehaviour
             return;
         }
 
-        Instantiate(TowerSeleccion.SelectedTowerPrefab, ghostInstance.transform.position, Quaternion.identity);
+        GameObject tower = Instantiate(TowerSeleccion.SelectedTowerPrefab, ghostInstance.transform.position, Quaternion.identity);
         Debug.Log("TORRE COLOCADA en " + cellPos);
 
         TowerSeleccion.SelectedTowerPrefab = null;
