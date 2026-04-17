@@ -8,7 +8,6 @@ public class Tower : MonoBehaviour
     public Transform firePoint;
 
     private float fireCooldown = 0f;
-<<<<<<< Updated upstream
     private Animator animator;
     private TowerState currentState = TowerState.Construction;
     private Enemy currentTarget;
@@ -139,36 +138,12 @@ public class Tower : MonoBehaviour
     Enemy FindBestTarget()
     {
         Enemy[] enemies = GameObject.FindObjectsOfType<Enemy>();
-=======
-
-    void Update()
-    {
-        fireCooldown -= Time.deltaTime;
-
-        Enemy target = FindBestTarget();
-
-        if (target != null && fireCooldown <= 0f)
-        {
-            Shoot(target);
-            fireCooldown = 1f / fireRate;
-        }
-    }
-
-    Enemy FindBestTarget()
-    {
-        Enemy[] enemies = GameObject.FindObjectsOfType<Enemy>();
-
->>>>>>> Stashed changes
         Enemy best = null;
         float bestProgress = -1f;
 
         foreach (Enemy e in enemies)
         {
             float dist = Vector2.Distance(transform.position, e.transform.position);
-<<<<<<< Updated upstream
-=======
-
->>>>>>> Stashed changes
             if (dist <= range)
             {
                 if (e.currentWayPoint > bestProgress)
@@ -188,8 +163,4 @@ public class Tower : MonoBehaviour
         Projectile pr = p.GetComponent<Projectile>();
         pr.target = target.transform;
     }
-<<<<<<< Updated upstream
 }
-=======
-}
->>>>>>> Stashed changes
