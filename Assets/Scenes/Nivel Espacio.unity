@@ -224,7 +224,7 @@ MonoBehaviour:
   - {fileID: 5946422917968853361, guid: 1ca7a22ef0a891b40bab5154caedd6f5, type: 3}
   - {fileID: 8630407490742384018, guid: fb1643b513d4141478da4dcbb1fb9246, type: 3}
   - {fileID: 8630407490742384018, guid: fb1643b513d4141478da4dcbb1fb9246, type: 3}
-  StartWaveButton: {fileID: 0}
+  StartWaveButton: {fileID: 1628281089}
   wayPoints:
   - {fileID: 561265867}
   - {fileID: 1420185872}

@@ -987,13 +987,27 @@ MonoBehaviour:
   - {fileID: 5946422917968853361, guid: 1ca7a22ef0a891b40bab5154caedd6f5, type: 3}
   - {fileID: 8630407490742384018, guid: fb1643b513d4141478da4dcbb1fb9246, type: 3}
   - {fileID: 8630407490742384018, guid: fb1643b513d4141478da4dcbb1fb9246, type: 3}
-  StartWaveButton: {fileID: 0}
+  StartWaveButton: {fileID: 312880419}
   wayPoints:
   - {fileID: 2004126117}
   - {fileID: 220765804}
   - {fileID: 1869602217}
   - {fileID: 321551205}
   - {fileID: 2099310795}
+  - {fileID: 482333526}
+  - {fileID: 1498725813}
+  - {fileID: 1407688827}
+  - {fileID: 638123719}
+  - {fileID: 1467108225}
+  - {fileID: 1624071821}
+  - {fileID: 677095486}
+  - {fileID: 482333526}
+  - {fileID: 1498725813}
+  - {fileID: 1407688827}
+  - {fileID: 638123719}
+  - {fileID: 1467108225}
+  - {fileID: 1624071821}
+  - {fileID: 677095486}
   - {fileID: 482333526}
   - {fileID: 1498725813}
   - {fileID: 1407688827}
@@ -1023,6 +1037,20 @@ Transform:
   - {fileID: 1869602217}
   - {fileID: 321551205}
   - {fileID: 2099310795}
+  - {fileID: 482333526}
+  - {fileID: 1498725813}
+  - {fileID: 1407688827}
+  - {fileID: 638123719}
+  - {fileID: 1467108225}
+  - {fileID: 1624071821}
+  - {fileID: 677095486}
+  - {fileID: 482333526}
+  - {fileID: 1498725813}
+  - {fileID: 1407688827}
+  - {fileID: 638123719}
+  - {fileID: 1467108225}
+  - {fileID: 1624071821}
+  - {fileID: 677095486}
   - {fileID: 482333526}
   - {fileID: 1498725813}
   - {fileID: 1407688827}

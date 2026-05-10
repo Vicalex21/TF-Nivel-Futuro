@@ -15,7 +15,10 @@ public class Wavemanager : MonoBehaviour
 
     void Start()
     {
-        StartWaveButton.onClick.AddListener(IniciarOleada);
+        if (StartWaveButton != null)
+        {
+            StartWaveButton.onClick.AddListener(IniciarOleada);
+        }
     }
 
     public void IniciarOleada()
@@ -27,27 +30,31 @@ public class Wavemanager : MonoBehaviour
     IEnumerator RunWave()
     {
         WaveRunning = true;
-        StartWaveButton.interactable = false;
+        if (StartWaveButton != null) StartWaveButton.interactable = false;
 
-        for (int i = 0; i < enemyPrefabs.Length; i++)
+        foreach (GameObject prefab in enemyPrefabs)
         {
-            if (enemyPrefabs[i] != null)
+            if (prefab != null)
             {
-                SpawnEnemy(enemyPrefabs[i]);
+                SpawnEnemy(prefab);
                 yield return new WaitForSeconds(spawnDelay);
             }
         }
 
         WaveRunning = false;
-        StartWaveButton.interactable = true;
+        if (StartWaveButton != null) StartWaveButton.interactable = true;
         CurrentWaveIndex++;
     }
 
     void SpawnEnemy(GameObject prefab)
     {
+        if (wayPoints == null || wayPoints.Length == 0) return;
         GameObject e = Instantiate(prefab, wayPoints[0].position, Quaternion.identity);
         Enemy enemy = e.GetComponent<Enemy>();
-        enemy.waypoints = wayPoints;
-        enemy.speed = enemySpeed;
+        if (enemy != null)
+        {
+            enemy.waypoints = wayPoints;
+            enemy.speed = enemySpeed;
+        }
     }
 }
