@@ -1,6 +1,7 @@
 using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
+using TMPro;
 
 public class Wavemanager : MonoBehaviour
 {
@@ -12,6 +13,8 @@ public class Wavemanager : MonoBehaviour
     public int CurrentWaveIndex = 0;
     public bool WaveRunning = false;
     public float enemySpeed = 2f;
+
+    public TextMeshProUGUI waveTxt;
 
     void Start()
     {
@@ -44,6 +47,7 @@ public class Wavemanager : MonoBehaviour
         WaveRunning = false;
         if (StartWaveButton != null) StartWaveButton.interactable = true;
         CurrentWaveIndex++;
+        waveTxt.text = (CurrentWaveIndex + 1).ToString();
     }
 
     void SpawnEnemy(GameObject prefab)

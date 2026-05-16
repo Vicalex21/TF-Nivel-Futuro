@@ -18,6 +18,8 @@ public class Tower : MonoBehaviour
     private float chargeTimer = 0f;
     private float chargeDuration = 5f;
 
+    public int towerPrice = 1;
+
     enum TowerState
     {
         Construction,

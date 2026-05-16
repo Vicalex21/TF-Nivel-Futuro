@@ -26,6 +26,7 @@ public class Projectile : MonoBehaviour
             {
                 e.TakeDamage(1);
             }
+            CoinManager.instance.UpdateCoins(15);
             Destroy(gameObject);
         }
     }

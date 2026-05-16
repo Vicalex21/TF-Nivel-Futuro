@@ -102,6 +102,7 @@ MonoBehaviour:
   fireRate: 1
   projectilePrefab: {fileID: 4437429281821004327, guid: f470f41866e8b20458688c30d174f118, type: 3}
   firePoint: {fileID: 4506212947824616060}
+  towerPrice: 10
 --- !u!95 &5765213247544440526
 Animator:
   serializedVersion: 5

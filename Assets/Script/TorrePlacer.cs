@@ -111,6 +111,8 @@ public class TorrePlacer : MonoBehaviour
         GameObject tower = Instantiate(TowerSeleccion.SelectedTowerPrefab, ghostInstance.transform.position, Quaternion.identity);
         Debug.Log("TORRE COLOCADA en " + cellPos);
 
+        CoinManager.instance.UpdateCoins(-TowerSeleccion.SelectedTowerPrefab.GetComponent<Tower>().towerPrice);
+
         TowerSeleccion.SelectedTowerPrefab = null;
 
         occupiedTiles.Add(cellPos);
